@@ -7,7 +7,7 @@ import {
   MAX_NAME_LENGTH,
   type Wish,
 } from "@/lib/wishes";
-import { useGuestName } from "./GuestName";
+import { useGuestName } from "@/lib/useGuestName";
 import { useInvitation } from "./InvitationProvider";
 
 const labelClass =

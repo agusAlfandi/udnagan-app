@@ -6,7 +6,3 @@ import { useSearchParams } from "next/navigation";
 export function useGuestName() {
   return useSearchParams().get("to")?.trim() ?? "";
 }
-
-export default function GuestName({ fallback }: { fallback: string }) {
-  return useGuestName() || fallback;
-}

@@ -1,11 +1,7 @@
 "use client";
 
-import { Suspense } from "react";
 import { WEDDING_CONFIG } from "@/config/wedding";
-import GuestName from "./GuestName";
 import { useInvitation } from "./InvitationProvider";
-
-const DEFAULT_GUEST = "Tamu Undangan";
 
 export default function Cover() {
   const { opened, openInvitation } = useInvitation();
@@ -33,22 +29,6 @@ export default function Cover() {
         </h1>
 
         <div className="w-24 divider-gold" />
-
-        <div className="space-y-1.5 py-2">
-          <p className="text-xs sm:text-sm text-ivory/80">
-            Kepada Yth. Bapak/Ibu/Saudara/i:
-          </p>
-          <div className="inline-block bg-sage-dark/60 border border-gold/30 rounded-2xl px-6 py-3 shadow-inner">
-            <p className="font-serif text-2xl sm:text-3xl text-gold-light font-medium tracking-wide break-words">
-              <Suspense fallback={DEFAULT_GUEST}>
-                <GuestName fallback={DEFAULT_GUEST} />
-              </Suspense>
-            </p>
-          </div>
-          <p className="text-[11px] text-ivory/60 pt-1 italic">
-            Mohon maaf apabila ada kesalahan penulisan nama/gelar
-          </p>
-        </div>
 
         <button
           type="button"
