@@ -1,3 +1,6 @@
+import couplePhoto from "@/public/images/pasangan.jpg";
+import thumbnail from "@/public/images/thumbnail.jpg";
+
 /**
  * =================================================================
  * KONFIGURASI UNDANGAN - cukup edit file ini untuk mengganti data
@@ -15,7 +18,7 @@ export const WEDDING_CONFIG = {
     groomFullName: "Rahmat Syariffudin",
     brideFullName: "Anindita Diana Rizabella",
     monogram: "R & A",
-    photo: "/images/pasangan.jpg",
+    photo: couplePhoto,
   },
 
   // Target hitung mundur, format 'YYYY-MM-DDTHH:mm:ss+07:00' (WIB)
@@ -28,7 +31,7 @@ export const WEDDING_CONFIG = {
   share: {
     description:
       "Minggu, 17 Januari 2027 di Kalasan, Sleman. Kami mengundang Anda untuk hadir dan memberikan doa restu.",
-    thumbnail: "/images/thumbnail.jpg",
+    thumbnail: thumbnail.src,
   },
 
   quote: {
@@ -43,9 +46,9 @@ export const WEDDING_CONFIG = {
       icon: "fa-solid fa-ring",
       date: "Minggu, 17 Januari 2027",
       time: "Pukul 08.00 - 10.00 WIB",
-      venue: "Juwangen RT 03 RW 10, Purwomartani, Kalasan, Sleman",
+      venue: "Juwangen RT 03 RW 01, Purwomartani, Kalasan, Sleman",
       address:
-        "Jl. Kenanga, Juwangen RT 03 RW 10, Purwomartani, Kalasan, Sleman, Yogyakarta",
+        "Jl. Kenanga, Juwangen RT 03 RW 01, Purwomartani, Kalasan, Sleman, Yogyakarta",
       mapsUrl: "https://maps.app.goo.gl/RgyM1Rv4Wb9mWHf86",
     },
     {
@@ -53,9 +56,9 @@ export const WEDDING_CONFIG = {
       icon: "fa-solid fa-champagne-glasses",
       date: "Minggu, 17 Januari 2027",
       time: "Pukul 10.00 - 13.00 WIB",
-      venue: "Juwangen RT 03 RW 10, Purwomartani, Kalasan, Sleman",
+      venue: "Juwangen RT 03 RW 01, Purwomartani, Kalasan, Sleman",
       address:
-        "Jl. Kenanga, Juwangen RT 03 RW 10, Purwomartani, Kalasan, Sleman, Yogyakarta",
+        "Jl. Kenanga, Juwangen RT 03 RW 01, Purwomartani, Kalasan, Sleman, Yogyakarta",
       mapsUrl: "https://maps.app.goo.gl/RgyM1Rv4Wb9mWHf86",
     },
   ],
@@ -63,12 +66,12 @@ export const WEDDING_CONFIG = {
   // Item terakhir otomatis diberi label warna emas
   loveStory: [
     {
-      year: "2023",
+      year: "2020",
       title: "Pertemuan Pertama",
       text: "Awal bertemu kujemput dirinya di belakang rumah.",
     },
     {
-      year: "2026",
+      year: "2025",
       title: "Lamaran",
       text: "Dengan niat tulus dan restu kedua keluarga, kami memantapkan hati untuk melangkah ke jenjang yang lebih serius.",
     },

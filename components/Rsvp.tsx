@@ -43,7 +43,7 @@ export default function Rsvp() {
             Konfirmasi &amp; Doa
           </p>
           <h3 className="font-serif text-4xl sm:text-5xl font-semibold text-sage">
-            RSVP &amp; Buku Tamu
+            Buku Tamu
           </h3>
           <p className="text-sm text-sage/80">
             Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila
